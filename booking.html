@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование билетов — Кинотеатр</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html#top">Кинотеатр</a>
+            <nav aria-label="Основное меню">
+                <ul class="menu">
+                    <li class="dropdown">
+                        <a href="index.html#movies">Афиша ▾</a>
+                        <ul class="submenu">
+                            <li><a href="index.html#moon">Лунный маршрут</a></li>
+                            <li><a href="index.html#lighthouse">Тайна маяка</a></li>
+                            <li><a href="index.html#city">Ритм города</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html#schedule">Расписание</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section container" id="booking">
+            <h1>Бронирование билетов</h1>
+            <p class="section-text">Выберите фильм, количество билетов и удобный ряд.</p>
+
+            <form class="booking-form" action="booking.html#booking" method="get">
+                <div class="field">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" autocomplete="given-name" required>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+79991234567" pattern="\+7[0-9]{10}" title="Введите +7 и 10 цифр без пробелов" aria-describedby="phone-help" required>
+                    <small id="phone-help">Формат: +79991234567, без пробелов.</small>
+                </div>
+
+                <div class="field">
+                    <label for="film">Фильм</label>
+                    <select id="film" name="film" required>
+                        <option value="" disabled selected>Выберите фильм</option>
+                        <option value="moon">Лунный маршрут — 15:20</option>
+                        <option value="sea">Лето у моря — 13:00</option>
+                        <option value="lighthouse">Тайна маяка — 17:30</option>
+                        <option value="forest">Лесные друзья — 11:00</option>
+                        <option value="city">Ритм города — 19:40</option>
+                        <option value="road">За поворотом — 21:50</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="tickets">Количество билетов</label>
+                    <input type="number" id="tickets" name="tickets" min="1" max="6" value="1" required>
+                </div>
+
+                <fieldset>
+                    <legend>Ряд</legend>
+                    <div class="radio-options">
+                        <div><input type="radio" id="row-front" name="row" value="front" required> <label for="row-front">Передний</label></div>
+                        <div><input type="radio" id="row-middle" name="row" value="middle" required> <label for="row-middle">Средний</label></div>
+                        <div><input type="radio" id="row-back" name="row" value="back" required> <label for="row-back">Задний</label></div>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="comment">Комментарий</label>
+                    <textarea id="comment" name="comment" rows="4" placeholder="Например, места рядом"></textarea>
+                </div>
+
+                <button class="button" type="submit">Забронировать</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-inner">
+            <div>
+                <h2>Контакты</h2>
+                <p>ул. Центральная, 10 · Ежедневно 10:00–23:00</p>
+                <a href="mailto:kassa@cinema.example">kassa@cinema.example</a>
+            </div>
+            <p>© 2026 Кинотеатр</p>
+        </div>
+    </footer>
+
+    <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+</body>
+</html>

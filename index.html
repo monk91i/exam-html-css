@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинотеатр — афиша</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo" href="#top">Кинотеатр</a>
+            <nav aria-label="Основное меню">
+                <ul class="menu">
+                    <li class="dropdown">
+                        <a href="#movies">Афиша ▾</a>
+                        <ul class="submenu">
+                            <li><a href="#moon">Лунный маршрут</a></li>
+                            <li><a href="#lighthouse">Тайна маяка</a></li>
+                            <li><a href="#city">Ритм города</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#schedule">Расписание</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="container banner-inner">
+                <div class="banner-text">
+                    <h1>Хороший вечер начинается с кино</h1>
+                    <p>Выбирайте фильм, смотрите расписание и бронируйте места в кинотеатре.</p>
+                    <div class="buttons">
+                        <a class="button" href="#schedule">Выбрать сеанс</a>
+                        <a class="button button-light" href="#about">О кинотеатре</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="movies">
+            <h2>Сегодня в кино</h2>
+            <p class="section-text">Шесть историй для большого экрана.</p>
+            <div class="movies">
+                <article class="movie" id="moon">
+                    <span class="badge">Премьера</span>
+                    <div class="poster poster-space" role="img" aria-label="Заглушка постера «Лунный маршрут»: ракета">🚀</div>
+                    <div class="movie-info">
+                        <h3>Лунный маршрут</h3>
+                        <p>Фантастика</p>
+                        <p>118 минут · 12+</p>
+                        <p class="rating">★ 8,1 / 10</p>
+                    </div>
+                </article>
+
+                <article class="movie">
+                    <div class="poster poster-sea" role="img" aria-label="Заглушка постера «Лето у моря»: морская волна">🌊</div>
+                    <div class="movie-info">
+                        <h3>Лето у моря</h3>
+                        <p>Комедия</p>
+                        <p>96 минут · 6+</p>
+                        <p class="rating">★ 7,7 / 10</p>
+                    </div>
+                </article>
+
+                <article class="movie" id="lighthouse">
+                    <span class="badge">3D</span>
+                    <div class="poster poster-mystery" role="img" aria-label="Заглушка постера «Тайна маяка»: фонарик">🔦</div>
+                    <div class="movie-info">
+                        <h3>Тайна маяка</h3>
+                        <p>Детектив</p>
+                        <p>107 минут · 12+</p>
+                        <p class="rating">★ 8,3 / 10</p>
+                    </div>
+                </article>
+
+                <article class="movie">
+                    <div class="poster poster-forest" role="img" aria-label="Заглушка постера «Лесные друзья»: лиса">🦊</div>
+                    <div class="movie-info">
+                        <h3>Лесные друзья</h3>
+                        <p>Мультфильм</p>
+                        <p>84 минуты · 0+</p>
+                        <p class="rating">★ 8,0 / 10</p>
+                    </div>
+                </article>
+
+                <article class="movie" id="city">
+                    <div class="poster poster-city" role="img" aria-label="Заглушка постера «Ритм города»: наушники">🎧</div>
+                    <div class="movie-info">
+                        <h3>Ритм города</h3>
+                        <p>Драма</p>
+                        <p>112 минут · 16+</p>
+                        <p class="rating">★ 7,9 / 10</p>
+                    </div>
+                </article>
+
+                <article class="movie">
+                    <span class="badge">Последний день</span>
+                    <div class="poster poster-road" role="img" aria-label="Заглушка постера «За поворотом»: автомобиль">🚗</div>
+                    <div class="movie-info">
+                        <h3>За поворотом</h3>
+                        <p>Приключения</p>
+                        <p>104 минуты · 12+</p>
+                        <p class="rating">★ 7,8 / 10</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" id="schedule">
+            <h2>Расписание сеансов</h2>
+            <table>
+                <caption>Сеансы на сегодня</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Фильм</th>
+                        <th scope="col">Зал</th>
+                        <th scope="col">Время</th>
+                        <th scope="col">Цена</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Лесные друзья</td><td>1</td><td><time datetime="11:00">11:00</time></td><td>250 ₽</td></tr>
+                    <tr><td>Лето у моря</td><td>2</td><td><time datetime="13:00">13:00</time></td><td>300 ₽</td></tr>
+                    <tr><td>Лунный маршрут</td><td>1</td><td><time datetime="15:20">15:20</time></td><td>400 ₽</td></tr>
+                    <tr><td>Тайна маяка</td><td>3</td><td><time datetime="17:30">17:30</time></td><td>450 ₽</td></tr>
+                    <tr><td>Ритм города</td><td>2</td><td><time datetime="19:40">19:40</time></td><td>350 ₽</td></tr>
+                    <tr><td>За поворотом</td><td>1</td><td><time datetime="21:50">21:50</time></td><td>300 ₽</td></tr>
+                </tbody>
+            </table>
+            <a class="button tooltip" href="booking.html" data-tip="Можно выбрать от 1 до 6 билетов">Забронировать билеты</a>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-inner">
+            <div>
+                <h2>Контакты</h2>
+                <p>ул. Центральная, 10 · Ежедневно 10:00–23:00</p>
+                <a href="mailto:kassa@cinema.example">kassa@cinema.example</a>
+            </div>
+            <p>© 2026 Кинотеатр</p>
+        </div>
+    </footer>
+
+    <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+
+    <section class="modal" id="about" aria-labelledby="about-title" tabindex="-1">
+        <div class="modal-content">
+            <a class="modal-close" href="#top" aria-label="Закрыть окно">×</a>
+            <h2 id="about-title">Кинотеатр</h2>
+            <p>У нас три зала, удобные кресла и фильмы для всей семьи. Приходите за 15 минут до начала сеанса, чтобы спокойно выбрать места и купить попкорн.</p>
+        </div>
+    </section>
+</body>
+</html>
